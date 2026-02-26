@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Proposta Comercial — GrowDoc Program",
-  description: "Marketing médico completo: tráfego pago, landing page, CRM e muito mais.",
+  title: "Proposta Comercial — GrowDoc Program 2.0",
+  description: "Marketing médico completo: tráfego pago em 1 plataforma, landing page, CRM e muito mais.",
   icons: {
     icon: "/images/favicon.png",
     shortcut: "/images/favicon.png",

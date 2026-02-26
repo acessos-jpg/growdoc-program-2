@@ -47,7 +47,7 @@ export default function Hero() {
           className="mb-8 inline-flex items-center gap-2 border border-[#01FEC2]/25 rounded-full px-5 py-2 text-sm text-[#01FEC2]/80 bg-[#01FEC2]/5 backdrop-blur-sm"
         >
           <Zap className="w-4 h-4 text-[#01FEC2]" />
-          Funil de Aquisição de Paciente Qualificado
+          GrowDoc Program 2.0
         </motion.div>
 
         {/* Headline */}
@@ -72,7 +72,7 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 1 }}
           className="text-lg md:text-xl text-white/50 max-w-2xl leading-relaxed mb-4"
         >
-          Sistema completo de marketing médico com anúncios pagos no Google e Instagram,
+          Sistema completo de marketing médico com anúncios pagos no Google ou Instagram,
           gestão de contatos e acompanhamento mensal.
         </motion.p>
 

@@ -6,7 +6,7 @@ import { Check, Clock, Shield, ArrowRight, Sparkles } from "lucide-react";
 const CHECKOUT_URL = "/termos";
 
 const entregaveis = [
-  "Funil APQ — até 32 peças de anúncios",
+  "Funil APQ — 1 plataforma (Google ou Instagram)",
   "Landing Page de alta conversão",
   "Ficha Google Meu Negócio com SEO",
   "CRM GrowDoc — sem custo adicional",
@@ -64,13 +64,13 @@ export default function Proposta() {
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 mb-8 pt-4">
             <div>
               <p className="text-[#01FEC2] text-sm font-semibold tracking-widest uppercase mb-1">Plano</p>
-              <h3 className="text-2xl md:text-3xl font-bold">GrowDoc Program</h3>
+              <h3 className="text-2xl md:text-3xl font-bold">GrowDoc Program 2.0</h3>
             </div>
             <div className="text-left sm:text-right">
               <p className="text-white/40 text-sm">Investimento mensal</p>
               <div className="flex items-baseline gap-1">
                 <span className="text-white/60 text-lg">R$</span>
-                <span className="text-4xl md:text-5xl font-bold text-white">2.997</span>
+                <span className="text-4xl md:text-5xl font-bold text-white">2.500</span>
                 <span className="text-white/40">/mês</span>
               </div>
               <p className="text-white/30 text-xs mt-1">Mínimo 3 meses</p>

@@ -44,12 +44,12 @@ export default function Entregaveis() {
 
             <h3 className="text-2xl md:text-3xl font-bold mb-3">Funil APQ — Aquisição de Paciente Qualificado</h3>
             <p className="text-white/50 leading-relaxed max-w-lg mb-6">
-              Estrutura completa de anúncios no Instagram e Meta (Facebook) para geração de leads.
-              Até 32 peças únicas entre estáticos e vídeos, otimizados para atrair pacientes qualificados.
+              Estrutura completa de anúncios em 1 plataforma — Google Ads ou Meta Ads (Instagram e Facebook)
+              — para geração de leads qualificados para o seu consultório.
             </p>
 
             <div className="flex flex-wrap gap-2">
-              {["Google Ads", "Meta Ads", "Até 32 peças", "Otimização contínua"].map((tag) => (
+              {["Google Ads ou Meta Ads", "1 funil", "Otimização contínua"].map((tag) => (
                 <span key={tag} className="text-xs text-[#01FEC2]/80 bg-[#01FEC2]/8 border border-[#01FEC2]/15 px-3 py-1.5 rounded-full">
                   {tag}
                 </span>
