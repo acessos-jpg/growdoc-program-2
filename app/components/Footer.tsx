@@ -81,7 +81,7 @@ export default function Footer() {
           </motion.a>
 
           <p className="mt-6 text-white/20 text-sm">
-            R$2.997/mês · Plano semestral · Setup grátis
+            R$2.500/mês · Plano semestral · Setup grátis
           </p>
         </motion.div>
       </div>
