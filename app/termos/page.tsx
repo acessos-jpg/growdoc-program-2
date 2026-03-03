@@ -6,7 +6,7 @@ import Image from "next/image";
 import { Check, Shield, Clock, FileText, ArrowRight, AlertCircle, Info } from "lucide-react";
 import confetti from "canvas-confetti";
 
-const CHECKOUT_URL = "#"; // checkout a definir
+const CHECKOUT_URL = "https://checkout.barte.com/payment-link/e551e580-8067-47b8-9df8-fb174523c395";
 
 const pontosPrincipais = [
   {
