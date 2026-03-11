@@ -7,7 +7,9 @@ import { Check, Shield, Clock, FileText, ArrowRight, AlertCircle, Info } from "l
 import confetti from "canvas-confetti";
 
 const CHECKOUT_URL = "https://checkout.barte.com/payment-link/e551e580-8067-47b8-9df8-fb174523c395";
-const FORMSPREE_URL = "https://formspree.io/f/xpqjvelq";
+const WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbycap7g8OWi2A64SsQ2hkeqhie4SeqRnXXsnrM8QVb9RT_Fy7KsV8Mzw_pBSbLT71Zf/exec";
+const PLANO = "GrowDoc Program 2.0";
+const ENTREGAVEIS = "Campanha 1 plataforma APQ (Google Ads OU Meta Ads), CRM GrowDoc, Landing Page, Google Meu Negocio (SEO), Ensaio ART.IA (5 fotos), Suporte secretaria, Manual de Sobrevivencia do Marketing Medico";
 
 const pontosPrincipais = [
   {
@@ -130,28 +132,13 @@ export default function TermosPage() {
     }
   };
 
-  const registrarAceite = async (nome: string, email: string) => {
-    try {
-      await fetch(FORMSPREE_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          nome,
-          email,
-          plano: "GrowDoc Program 2.0",
-          url: window.location.href,
-          userAgent: navigator.userAgent,
-          timestamp: new Date().toISOString(),
-        }),
-      });
-    } catch (_) {}
-  };
-
-  const handleConcordar = async (e: React.MouseEvent) => {
+  const handleConcordar = (e: React.MouseEvent) => {
     if (!podeProsseguir) { e.preventDefault(); return; }
     e.preventDefault();
-    await registrarAceite(nome, email);
-    window.open(CHECKOUT_URL, "_blank", "noopener,noreferrer");
+    const timestamp = new Date().toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" });
+    const params = new URLSearchParams({ nome, email, cpf: "-", telefone: "-", valorPago: "R$ 2.500,00/mes", entregaveis: ENTREGAVEIS, plano: PLANO, timestamp, ip: "-" });
+    try { navigator.sendBeacon(`${WEBHOOK_URL}?${params.toString()}`); } catch { new window.Image().src = `${WEBHOOK_URL}?${params.toString()}`; }
+    window.open(CHECKOUT_URL, "_blank");
   };
 
   return (
