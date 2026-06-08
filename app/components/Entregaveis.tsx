@@ -43,10 +43,10 @@ export default function Entregaveis() {
               <Megaphone className="w-7 h-7 text-[#01FEC2]" />
             </div>
 
-            <h3 className="text-2xl md:text-3xl font-bold mb-3">Funil APQ — Aquisição de Paciente Qualificado</h3>
+            <h3 className="text-2xl md:text-3xl font-bold mb-3">Funil APQ — Aquisição de Lead</h3>
             <p className="text-white/50 leading-relaxed max-w-lg mb-6">
               Estrutura completa de anúncios em 1 plataforma — Google Ads ou Meta Ads (Instagram e Facebook)
-              — para geração de leads qualificados para o seu consultório.
+              — para geração de leads para o seu consultório.
             </p>
 
             <div className="flex flex-wrap gap-2">
